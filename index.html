@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>airportmaker · makr.tools</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="brand.css">
@@ -975,5 +978,7 @@ $('#preset').onchange=e=>{
   ['cBg','cTar','cLine','cBuild','cAir'].forEach((id,i)=>{$('#'+id).value=P[i];S.settings.colors[['bg','tar','line','build','air'][i]]=P[i];}); render();
 };
 </script>
+<script src="/_stat/zaehler.js" data-seite="airportmaker" defer></script>
+<script src="/_ui/fuss.js" defer></script>
 </body>
 </html>
